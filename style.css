@@ -1,0 +1,14 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:Arial, sans-serif; line-height:1.6; color:#222; background:#fdfdfd; }
+.hero { background:url('../images/hero.jpg') center/cover no-repeat; color:#fff; height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; }
+.hero h1 { font-size:3rem; }
+.hero p { font-size:1.25rem; margin-top:1rem; }
+section { padding:4rem 2rem; max-width:1000px; margin:auto; }
+h2 { font-size:2rem; margin-bottom:1rem; text-align:center; }
+.about p { text-align:center; max-width:700px; margin:auto; }
+.portfolio .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.5rem; margin-top:2rem; }
+.card { background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center; }
+.card img { width:100%; display:block; }
+.card h3 { padding:1rem; }
+.contact { text-align:center; }
+footer { background:#111; color:#ccc; padding:1rem; text-align:center; }
